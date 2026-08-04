@@ -50,9 +50,9 @@ python sensorimotor_vs_ideomotor.py
 | Model | CV AUC | Test AUC | Test Accuracy |
 |---|---|---|---|
 | Random Forest | ~1.00 | 1.00 | 98% |
-| Logistic Regression | — | — | — |
 
-Top features by importance: `pitch_error` (~0.6), `session_time`, `timing_error`, `accuracy`, `physiology`
+Top features by importance: `pitch_error` (~0.6), `session_time`, `timing_error`, `accuracy`, `physiology` as shown below:
+!(forest_feature_importance.png)
 
 ## Background
 
