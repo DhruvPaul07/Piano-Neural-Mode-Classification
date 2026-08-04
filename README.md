@@ -1,7 +1,7 @@
 Sensorimotor vs. Ideomotor Piano Learning Classifier
 
 **Course:** AP Research
-**Year:** Senior Year
+**Year:** Senior Year 2025-26
 
 ## Description
 
@@ -58,5 +58,4 @@ Top features by importance: `pitch_error` (~0.6), `session_time`, `timing_error`
 
 Sensorimotor learning is characterized by conscious error correction, high pitch/timing error, and frequent repetitions. Ideomotor learning reflects subconscious execution, longer sessions, and low reactive variability. The TGPM operationalizes these theoretical constructs as measurable behavioral signatures without requiring manual annotation.
 
-For full methodology and literature review, see the accompanying research paper.
-ding README_SensorimotorIdeomotor.md…]()
+For full methodology and literature review, see the accompanying research paper "Final Academic Paper Dhruv.docx".
