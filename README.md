@@ -50,7 +50,6 @@ python sensorimotor_vs_ideomotor.py
 | Model | CV AUC | Test AUC | Test Accuracy |
 |---|---|---|---|
 | Random Forest | ~1.00 | 1.00 | 98% |
-|---|---|---|---|
 
 ![](roc_curve.png)
 ![](confusion_matrix.png)
