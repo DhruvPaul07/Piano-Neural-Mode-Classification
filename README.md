@@ -52,6 +52,7 @@ python sensorimotor_vs_ideomotor.py
 | Random Forest | ~1.00 | 1.00 | 98% |
 
 ![](roc_curve.png)
+
 ![](confusion_matrix.png)
 
 Top features by importance: `pitch_error` (~0.6), `session_time`, `timing_error`, `accuracy`, `physiology` as shown below:
