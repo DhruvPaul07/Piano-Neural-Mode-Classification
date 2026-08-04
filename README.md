@@ -5,7 +5,7 @@ Sensorimotor vs. Ideomotor Piano Learning Classifier
 
 ## Description
 
-A supervised machine learning classifier that distinguishes sensorimotor learning from ideomotor learning in adult piano practice sessions. Because ground-truth learning mode labels do not exist in the wild, the project applies Theory-Guided Proxy Mapping (TGPM) — a labeling strategy derived from motor learning theory — to assign labels before training. A Random Forest and Logistic Regression model are both evaluated; the Random Forest achieves 98% test accuracy with a ROC-AUC of 1.00.
+A supervised machine learning classifier that distinguishes sensorimotor learning from ideomotor learning in adult piano practice sessions. Because ground-truth learning mode labels do not exist in the wild, the project applies Theory-Guided Proxy Mapping (TGPM) — a labeling strategy derived from motor learning theory — to assign labels before training. A Random Forest model was evaluated; the Random Forest achieved 98% test accuracy with a ROC-AUC of 1.00.
 
 This code was written to support the AP Research paper: *"Can we classify sensorimotor and ideomotor learning modes in adult piano practice using supervised machine learning?"*
 
